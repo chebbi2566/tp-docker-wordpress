@@ -1,0 +1,3 @@
+# Les vrais mots de passe ne doivent jamais etre publies
+.env
+.DS_Store
